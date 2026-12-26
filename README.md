@@ -1,8 +1,6 @@
 # Orbit OS
 
-My phone operating system. Runs on Android (as a launcher), on Linux (as a full OS), and on iPhone (as a web app).
+My phone operating system. It runs on Linux, on PCs and on the Orbit phone.
 
-- `android/` — the Android app and its update feed
-- `linux/` — the Linux build and its update feed
-
-Updates are delivered from here: each device checks its `latest.json` and installs new versions on its own.
+- `linux/` holds the newest version. Every Orbit device looks at `linux/latest.json` and offers the update when there is one.
+- Each update is signed. Orbit refuses any update that was changed or made by somebody else.
